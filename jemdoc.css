@@ -900,6 +900,11 @@ a:focus-visible {
         margin: 0;
     }
 
+    #layout-content #paper-evotd img.main-image {
+        width: 100%;
+        height: auto;
+    }
+
     .award-columns,
     .service-grid {
         grid-template-columns: 1fr;
