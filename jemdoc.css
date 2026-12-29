@@ -438,10 +438,27 @@ body {
     line-height: 1.65;
 }
 
+#openings {
+    margin: 18px 0;
+    line-height: 1.5;
+}
+
+#openings > strong:first-child {
+    color: #b5361d;
+}
+
+#openings a,
+#news a,
+#tbAreaChair a {
+    color: var(--research-accent);
+}
+
+#news,
 .research-scope {
     margin: 24px 0 32px;
 }
 
+#news-title,
 #research-scope-title {
     margin: 0 0 16px;
     padding: 0;
