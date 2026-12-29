@@ -717,6 +717,17 @@ a:focus-visible {
     display: none;
 }
 
+#publications small {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--research-muted);
+}
+
+#publications small span {
+    white-space: nowrap;
+}
+
 #tbPublications tbody {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
